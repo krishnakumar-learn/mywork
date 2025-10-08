@@ -6,15 +6,15 @@ import (
 )
 
 func handler(w http.ResponseWriter, r *http.Request) {
-    // Set response header
-    w.Header().Set("Content-Type", "text/html")
+	// Set response header
+	w.Header().Set("Content-Type", "text/html")
 
-    // Write HTML content
-    fmt.Fprintln(w, `
+	// Write HTML content
+	fmt.Fprintln(w, `
     <!DOCTYPE html>
     <html>
     <head>
-        <title>Hello</title>
+        <title>Hello World</title>
         <style>
             body {
                 background-color: blue;
@@ -32,7 +32,6 @@ func handler(w http.ResponseWriter, r *http.Request) {
 `)
 
 }
-
 
 func main() {
 	http.HandleFunc("/", handler)
