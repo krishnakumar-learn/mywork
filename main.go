@@ -17,7 +17,7 @@ func handler(w http.ResponseWriter, r *http.Request) {
         <title>Hello World</title>
         <style>
             body {
-                background-color: blue;
+                background-color: green;
                 color: white;
                 font-family: Arial, sans-serif;
                 text-align: center;
